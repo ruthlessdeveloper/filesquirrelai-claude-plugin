@@ -30,7 +30,13 @@ The tools never change, restore or delete files, and they return no file content
 ## Install
 
 1. Install the FileSquirrelAI app from https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=readme (free 30-day trial).
-2. Connect it to Claude: in the app, **File → Settings... → Agents**, under **Connect your agents**, click **Add to Claude Desktop** (Claude Desktop and Cowork) or **Copy Setup** (Claude Code, then run the copied command). Restart Claude.
+2. Connect it to Claude:
+   - **Claude Code:** run this one line in PowerShell or a terminal (not inside Claude Code), then restart Claude Code:
+
+     ```
+     claude mcp add --scope user filesquirrel -- "C:/Program Files/FileSquirrel/Service/FileSquirrel.Mcp.exe"
+     ```
+   - **Claude Desktop and Cowork:** in the app, **File → Settings... → Agents**, under **Connect your agents**, click **Add to Claude Desktop**. Restart Claude.
 3. Add this plugin. In Claude Code:
 
 ```
