@@ -14,9 +14,9 @@ and Claude answers from FileSquirrelAI's log on your PC.
 
 A skill, `check-agent-changes`, that tells Claude when to use FileSquirrelAI's tools and how to report what it finds.
 
-The tools themselves come from the FileSquirrelAI app: its read-only MCP server, `FileSquirrel.Mcp.exe`, signed by DistillAI, which you connect to Claude from the app (see **Install**). The plugin doesn't start or configure any server.
+The tools themselves come from the FileSquirrelAI app, not from this plugin; the app's help explains connecting it to Claude. The plugin doesn't start, add or configure anything.
 
-The server has four tools, all read-only:
+The app provides four tools, all read-only:
 
 | Tool | What it returns |
 |---|---|
@@ -30,13 +30,7 @@ The tools never change, restore or delete files, and they return no file content
 ## Install
 
 1. Install the FileSquirrelAI app from https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=readme (free 30-day trial).
-2. Connect it to Claude:
-   - **Claude Code:** run this one line in PowerShell or a terminal (not inside Claude Code), then restart Claude Code:
-
-     ```
-     claude mcp add --scope user filesquirrel -- "C:/Program Files/FileSquirrel/Service/FileSquirrel.Mcp.exe"
-     ```
-   - **Claude Desktop and Cowork:** in the app, **File → Settings... → Agents**, under **Connect your agents**, click **Add to Claude Desktop**. Restart Claude.
+2. Connect it to Claude as its help describes: https://filesquirrelai.com/ai-help.html#5-how-to ("Ask Claude what an agent changed").
 3. Add this plugin. In Claude Code:
 
 ```
@@ -52,11 +46,11 @@ The tools never change, restore or delete files, and they return no file content
 
 ## Privacy Policy
 
-This plugin, and the FileSquirrelAI server it uses, run entirely on your PC.
+This plugin, and the FileSquirrelAI tools it uses, run entirely on your PC.
 
-- **Data collection:** the plugin collects nothing. The server reads FileSquirrelAI's local log (`C:\ProgramData\FileSquirrel`): file paths, times, the kind of change, and the program and agent that made it. No file contents.
+- **Data collection:** the plugin collects nothing. The tools read FileSquirrelAI's local log (`C:\ProgramData\FileSquirrel`): file paths, times, the kind of change, and the program and agent that made it. No file contents.
 - **Usage and storage:** results go only to the Claude app that asked, on your PC, as the answer to your question. Claude then handles them like anything else in your conversation, under Anthropic's own privacy terms. Nothing is stored by the plugin.
-- **Third-party sharing:** none. The plugin and the server make no network connections and send nothing to DistillAI or anyone else.
+- **Third-party sharing:** none. The plugin and the tools make no network connections and send nothing to DistillAI or anyone else.
 - **Data retention:** the plugin keeps nothing. FileSquirrelAI's log stays on your PC for as long as you keep it; the app's settings say how long, and uninstalling offers to remove it.
 - **Contact:** support@filesquirrelai.com.
 

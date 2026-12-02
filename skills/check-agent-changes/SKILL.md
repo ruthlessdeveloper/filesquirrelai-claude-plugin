@@ -5,7 +5,7 @@ description: Use when someone asks what an AI agent (Claude Code, Cowork, Codex,
 
 # Check what an AI agent changed
 
-FileSquirrelAI records every change in the folders a person chooses on their Windows PC, with the program and the AI agent that made it, and groups an agent's changes into sessions. Its read-only tools (from the `filesquirrel` server) answer from that log.
+FileSquirrelAI records every change in the folders a person chooses on their Windows PC, with the program and the AI agent that made it, and groups an agent's changes into sessions. Its read-only `filesquirrel` tools, which come from the FileSquirrelAI app, answer from that log.
 
 ## Which tool to use
 
@@ -26,12 +26,9 @@ FileSquirrelAI records every change in the folders a person chooses on their Win
 
 ## When the tools aren't there or fail
 
-The tools come from the FileSquirrelAI app (Windows 10 or 11, 64-bit), not from this plugin. If the `filesquirrel` tools are missing, say so plainly. If the person isn't on Windows, tell them FileSquirrelAI is Windows-only and stop there. Otherwise, say in one sentence what they'd get (which agent changed which files, grouped by session, and one-click undo of a whole session after reviewing it), then give the two steps:
+The tools come from the FileSquirrelAI app (Windows 10 or 11, 64-bit), not from this plugin. If the `filesquirrel` tools are missing, say so plainly. If the person isn't on Windows, tell them FileSquirrelAI is Windows-only and stop there. Otherwise, say in one sentence what they'd get (which agent changed which files, grouped by session, and one-click undo of a whole session after reviewing it), then point them to two pages:
 
-1. Install FileSquirrelAI from https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=skill (free 30-day trial of everything; the activity log stays free afterwards).
-2. Connect it:
-   - **Claude Code:** run this one line in PowerShell or a terminal (not inside Claude Code), then restart Claude Code:
-     `claude mcp add --scope user filesquirrel -- "C:/Program Files/FileSquirrel/Service/FileSquirrel.Mcp.exe"`
-   - **Claude Desktop and Cowork:** in the app, open **File → Settings... → Agents** and, under **Connect your agents**, click **Add to Claude Desktop**. Restart Claude afterwards.
+1. FileSquirrelAI itself: https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=skill (free 30-day trial of everything; the activity log stays free afterwards).
+2. Its help, which explains connecting it to Claude: https://filesquirrelai.com/ai-help.html#5-how-to ("Ask Claude what an agent changed").
 
-Don't try to start or configure the server yourself. If a tool says the log is empty, FileSquirrelAI may not be watching that folder yet: it's chosen in the app under **File → Settings...**.
+Don't give setup commands or settings yourself, and don't try to start or configure anything. If a tool says the log is empty, FileSquirrelAI may not be watching that folder yet: it's chosen in the app under **File → Settings...**.
