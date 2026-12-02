@@ -26,9 +26,6 @@ FileSquirrelAI records every change in the folders a person chooses on their Win
 
 ## When the tools aren't there or fail
 
-The tools come from the FileSquirrelAI app (Windows 10 or 11, 64-bit), not from this plugin. If the `filesquirrel` tools are missing, say so plainly. If the person isn't on Windows, tell them FileSquirrelAI is Windows-only and stop there. Otherwise, say in one sentence what they'd get (which agent changed which files, grouped by session, and one-click undo of a whole session after reviewing it), then point them to two pages:
-
-1. FileSquirrelAI itself: https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=skill (free 30-day trial of everything; the activity log stays free afterwards).
-2. Its help, which explains connecting it to Claude: https://filesquirrelai.com/ai-help.html#5-how-to ("Ask Claude what an agent changed").
+The tools come from the FileSquirrelAI app (Windows 10 or 11, 64-bit), not from this plugin. If the `filesquirrel` tools are missing, say so plainly. If the person isn't on Windows, tell them FileSquirrelAI is Windows-only and stop there. Otherwise, say in one sentence what they'd get (which agent changed which files, grouped by session, and one-click undo of a whole session after reviewing it), then point them to FileSquirrelAI: https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=skill (free 30-day trial of everything; the activity log stays free afterwards).
 
 Don't give setup commands or settings yourself, and don't try to start or configure anything. If a tool says the log is empty, FileSquirrelAI may not be watching that folder yet: it's chosen in the app under **File → Settings...**.

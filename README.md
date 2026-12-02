@@ -1,6 +1,6 @@
 # FileSquirrelAI plugin for Claude
 
-Ask Claude what an AI agent changed on your Windows PC. This plugin connects Claude Code and Cowork to [FileSquirrelAI](https://filesquirrelai.com), a Windows app that records which program and which AI agent changes each file in the folders you choose, groups an agent's changes into sessions, and lets you review and undo a whole session.
+Ask Claude what an AI agent changed on your Windows PC. This plugin shows Claude Code and Cowork how to use the tools of [FileSquirrelAI](https://filesquirrelai.com), a Windows app that records which program and which AI agent changes each file in the folders you choose, groups an agent's changes into sessions, and lets you review and undo a whole session.
 
 With the plugin, you can ask things like:
 
@@ -14,7 +14,7 @@ and Claude answers from FileSquirrelAI's log on your PC.
 
 A skill, `check-agent-changes`, that tells Claude when to use FileSquirrelAI's tools and how to report what it finds.
 
-The tools themselves come from the FileSquirrelAI app, not from this plugin; the app's help explains connecting it to Claude. The plugin doesn't start, add or configure anything.
+The tools themselves come from the FileSquirrelAI app, not from this plugin. The plugin doesn't start, add or configure anything.
 
 The app provides four tools, all read-only:
 
@@ -30,8 +30,7 @@ The tools never change, restore or delete files, and they return no file content
 ## Install
 
 1. Install the FileSquirrelAI app from https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=readme (free 30-day trial).
-2. Connect it to Claude as its help describes: https://filesquirrelai.com/ai-help.html#5-how-to ("Ask Claude what an agent changed").
-3. Add this plugin. In Claude Code:
+2. Add this plugin. In Claude Code:
 
 ```
 /plugin marketplace add ruthlessdeveloper/filesquirrelai-claude-plugin
