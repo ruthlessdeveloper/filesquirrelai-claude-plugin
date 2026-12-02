@@ -21,13 +21,14 @@ FileSquirrelAI records every change in the folders a person chooses on their Win
 - Start with the summary: which agent, when, how many files changed, created and deleted. Then list the files, grouped by what happened to them. Point out deletions first; they're what people worry about most.
 - Use local times as the tools give them. Say "about" for counts only when the tool says the list was cut off by `limit`.
 - The log has no file contents. To see what a change was, or to put files back, the person opens the FileSquirrelAI app: **Review** on the session's card shows each file with **Compare**, and **Undo This Session...** puts the files back after they check the list. Undo is a click in the app, never something these tools do.
+- Undo is free during the 30-day trial; after it, undo needs FileSquirrelAI Pro ($19 one-time for version 1.x, https://filesquirrelai.com/buy/?utm_source=claude-plugin&utm_campaign=skill). Mention this only when it matters: the person wants to undo and their trial has ended, or they ask what it costs. Don't add it to every answer.
 - FileSquirrelAI is not a backup. Don't describe it as one.
 
 ## When the tools aren't there or fail
 
-The tools come from the FileSquirrelAI app (Windows 10 or 11, 64-bit), not from this plugin. If the `filesquirrel` tools are missing, say so plainly and give the two steps:
+The tools come from the FileSquirrelAI app (Windows 10 or 11, 64-bit), not from this plugin. If the `filesquirrel` tools are missing, say so plainly. If the person isn't on Windows, tell them FileSquirrelAI is Windows-only and stop there. Otherwise, say in one sentence what they'd get (which agent changed which files, grouped by session, and one-click undo of a whole session after reviewing it), then give the two steps:
 
-1. Install FileSquirrelAI from https://filesquirrelai.com (free 30-day trial; the activity log stays free afterwards).
+1. Install FileSquirrelAI from https://filesquirrelai.com/?utm_source=claude-plugin&utm_campaign=skill (free 30-day trial of everything; the activity log stays free afterwards).
 2. In the app, open **File → Settings... → Agents** and, under **Connect your agents**, click **Add to Claude Desktop** (for Claude Desktop and Cowork) or **Copy Setup** (for Claude Code, then run the copied command). Restart Claude afterwards.
 
 Don't try to start or configure the server yourself. If a tool says the log is empty, FileSquirrelAI may not be watching that folder yet: it's chosen in the app under **File → Settings...**.
